@@ -11,7 +11,7 @@ class Innen < Formula
   on_macos do
     on_arm do
       url "https://github.com/RikaiDev/innen/releases/download/v#{version}/innen-aarch64-apple-darwin.tar.gz"
-      sha256 "f88df168aa29f834fec5df8a33540d26f9282b9b22a48d7b537a89f41979a442"
+      sha256 "6d89f65dbe5a41db811ea024df039727304b4655be954aed29ed3d71e91908ce"
     end
   end
 
