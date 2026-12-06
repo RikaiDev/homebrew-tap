@@ -5,13 +5,13 @@
 class Innen < Formula
   desc "Deterministic, zero-daemon CLI knowledge engine for LLM agents (Karpathy LLM Wiki)"
   homepage "https://github.com/RikaiDev/innen"
-  version "0.26.2"
+  version "0.26.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/RikaiDev/innen/releases/download/v#{version}/innen-aarch64-apple-darwin.tar.gz"
-      sha256 "d7d001812e372f0ace2af52dfa36b5f3d1e7023808b0ef2ffcdb5ea62903c246"
+      sha256 "18c625c8fe5829419e89994d4837929125312b42f70066039b76e0179fe08255"
     end
   end
 
