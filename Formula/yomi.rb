@@ -6,7 +6,9 @@ class Yomi < Formula
   license "MIT"
 
   def install
-    libexec.install "dist", "run.mjs", "package.json"
+    # PRIVACY.md is read at startup by the MCP policy loader (dist/mcp/policy.js)
+    # — without it the daemon fails with ENOENT before the server starts.
+    libexec.install "dist", "run.mjs", "package.json", "PRIVACY.md"
     (bin/"yomi").write <<~EOS
       #!/bin/bash
       exec bun "#{libexec}/run.mjs" "$@"
