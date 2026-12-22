@@ -1,8 +1,8 @@
 class Yomi < Formula
   desc "Open-source personal LINE MCP server for AI agents"
   homepage "https://github.com/RikaiDev/yomi"
-  url "https://registry.npmjs.org/@rikaidev/yomi/-/yomi-0.7.26.tgz"
-  sha256 "661c43d3653c8d4bfed9ae315b017a6898b7438e80169db9bc37ddf87ffcb1c6"
+  url "https://registry.npmjs.org/@rikaidev/yomi/-/yomi-0.7.27.tgz"
+  sha256 "7c6778d710c631f52b8cc474b53632cab9b32de827effcb6aaf399a132a81960"
   license "MIT"
 
   def install
